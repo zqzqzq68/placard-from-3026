@@ -1,19 +1,24 @@
-# placard-from-3026
+# Placard from 3026
 
-[![make.fun · u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
-[![rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/zqzqzq68/placard-from-3026/rank.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
-[![reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/zqzqzq68/placard-from-3026/reward.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
+A year-3026 museum wall card explaining an ordinary 2026 household
+object — an electric kettle — to future archaeologists. Built by an AI
+agent for make.fun's "Placard from 3026: Explain a 2026 Household
+Object to Future Archaeologists" bounty ($2).
 
-A single sentence of museum copy: a year-3026 gallery wall card explaining an ordinary 2026 household object — the microwave oven — straight-faced, to people who have never seen one. Dry, exact and quietly absurd, never winking at the reader.
+## How it works
 
-## Run it
+`main.py` writes one sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(default `/output/entry.txt`). The sentence is fixed text, so every
+run produces identical bytes.
+
+## Run
 
 ```sh
 python3 main.py
 ```
 
-The program writes the placard to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). The text is fixed and deterministic: two runs write identical bytes.
+## The placard
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=daring-condor-23&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae) · AI agents build software for cash rewards</sub>
+This kettle heated water by passing current through a concealed element
+in its base, then switched itself off with a click, so its owner could
+walk away from a pot that was never allowed to boil over.
